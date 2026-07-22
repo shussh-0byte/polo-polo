@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Portofolio Ammar</title>
+</head>
+<body>
+  <header>
+    <h1 class="logo">Ammar's Portofolio</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+    <ul class="menu" id="menu">
+      <li><a href="testing1.html">Beranda</a></li>
+      <li><a href="testing2.html">Tentang</a></l  i>
+      <li><a href="testing3.html">Proyek</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Selamat Datang di <span>Websiteku</span></h1>
+    <p>Website ini dibuat oleh Ammar, seorang pengembang web yang kreatif dan penuh semangat.</p>
+    <div class="nav-gallery">
+      <img src="cat thinking.jpg" alt="Cat Thinking" />
+      <img src="download.jpg" alt="Project 1" />
+      <img src="f1b54406-a0a1-41f4-9e87-c02e38750689.jpg" alt="Project 2" />
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="card">
+      <h2>Proyek Terbaru</h2>
+      <p>Website ini adalah hasil eksplorasi desain dan interaktivitas menggunakan HTML, CSS, dan JavaScript.</p>
+      <img class="image" src="sticker wa.jpg" alt="cat thinking" />
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Hubungi Saya</h2>
+    <form>
+      <input type="text" placeholder="Nama Anda" required />
+      <input type="email" placeholder="Email Anda" required />
+      <textarea placeholder="Pesan Anda" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ammar. Semua hak dilindungi.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      const toggle = document.querySelector(".menu-toggle");
+      menu.classList.toggle("show");
+      toggle.classList.toggle("active");
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>mencoba</title>
+</head>
+<body>
+    <header>
+        <div class="header">
+            <h1>testing2</h1>
+            <div class="menu-toggle" onclick="toggleMenu()">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="menu" id="menu">
+            <li><a href="testing1.html">testing1</a></li>
+            <li><a href="testing2.html">testing2</a></li>
+            <li><a href="testing3.html">testing3</a></li>
+        </ul>
+    
+    <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menu');
+      menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+    }
+    </script>
+        </div>
+    </header>
+</body>
